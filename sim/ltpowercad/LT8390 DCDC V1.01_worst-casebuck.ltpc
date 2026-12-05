@@ -11,11 +11,11 @@
       <BotFetThermalImpedanceCH4>50</BotFetThermalImpedanceCH4>
       <IcTa>50</IcTa>
       <LastSavedFilesCultureInfo>en-CA</LastSavedFilesCultureInfo>
-      <SolutionAreamm2>3081.9</SolutionAreamm2>
+      <SolutionAreamm2>3071.8</SolutionAreamm2>
       <SolutionComponentCount>31</SolutionComponentCount>
       <SolutionMaxHeightmm>35</SolutionMaxHeightmm>
-      <TotalSolutionAreamm2>3081.9</TotalSolutionAreamm2>
-      <TotalSolutionPrice>12.5392</TotalSolutionPrice>
+      <TotalSolutionAreamm2>3071.8</TotalSolutionAreamm2>
+      <TotalSolutionPrice>8.1208</TotalSolutionPrice>
     </ConverterSpec>
   </ConverterSpecs>
   <ProgramUserInfos>
@@ -240,33 +240,30 @@
       <HeightSyncStage1>1</HeightSyncStage1>
       <PackageSyncStage1>PG-TDSON-8</PackageSyncStage1>
       <ThetaJXSyncStage1>50</ThetaJXSyncStage1>
-      <PartNameControlStage2>BSC014N04LSI</PartNameControlStage2>
+      <PartNameControlStage2>ISC011N04LM7SC</PartNameControlStage2>
       <NumFetsControlStage2>2</NumFetsControlStage2>
-      <RdsonControlStage2>0.00147</RdsonControlStage2>
-      <Rdson1ControlStage2>0.0015</Rdson1ControlStage2>
+      <RdsonControlStage2>0.00109</RdsonControlStage2>
+      <Rdson1ControlStage2>0.0011</Rdson1ControlStage2>
       <Vgs1ControlStage2>4.5</Vgs1ControlStage2>
       <Vgs2ControlStage2>10</Vgs2ControlStage2>
-      <QgControlStage2>3.08E-08</QgControlStage2>
-      <QgsControlStage2>9.9E-09</QgsControlStage2>
-      <QgdControlStage2>8.9E-09</QgdControlStage2>
-      <CossControlStage2>1.2E-09</CossControlStage2>
-      <Rdson2ControlStage2>0.0012</Rdson2ControlStage2>
-      <Qg1ControlStage2>2.9E-08</Qg1ControlStage2>
-      <Qg2ControlStage2>4.9E-08</Qg2ControlStage2>
+      <QgControlStage2>2E-08</QgControlStage2>
+      <QgsControlStage2>8.7E-09</QgsControlStage2>
+      <QgdControlStage2>3.2E-09</QgdControlStage2>
+      <CossControlStage2>1.1E-09</CossControlStage2>
+      <Rdson2ControlStage2>0.00096</Rdson2ControlStage2>
+      <Qg1ControlStage2>2E-08</Qg1ControlStage2>
+      <Qg2ControlStage2>2E-08</Qg2ControlStage2>
       <VmillerControlStage2>2.5</VmillerControlStage2>
-      <VthControlStage2>1.6</VthControlStage2>
-      <RgControlStage2>0.9</RgControlStage2>
+      <VthControlStage2>1.4</VthControlStage2>
+      <RgControlStage2>1.2</RgControlStage2>
       <VendorControlStage2>INFINEON</VendorControlStage2>
       <VdssControlStage2>40</VdssControlStage2>
-      <VdiodeControlStage2>0.56</VdiodeControlStage2>
-      <LengthControlStage2>6.35</LengthControlStage2>
-      <WidthControlStage2>5.35</WidthControlStage2>
-      <HeightControlStage2>1.1</HeightControlStage2>
-      <PackageControlStage2>PG-TDSON-8</PackageControlStage2>
+      <VdiodeControlStage2>0.77</VdiodeControlStage2>
+      <LengthControlStage2>6</LengthControlStage2>
+      <WidthControlStage2>5</WidthControlStage2>
+      <HeightControlStage2>0.75</HeightControlStage2>
+      <PackageControlStage2>PG-WSON-8</PackageControlStage2>
       <ThetaJXControlStage2>50</ThetaJXControlStage2>
-      <PriceControlStage2>2.2092</PriceControlStage2>
-      <CostControlStage2>4.4184</CostControlStage2>
-      <PartPriceControlStage2>2.2092</PartPriceControlStage2>
       <PartNameSyncStage2>BSC010N04LSI</PartNameSyncStage2>
       <NumFetsSyncStage2>1</NumFetsSyncStage2>
       <RdsonSyncStage2>0.00108</RdsonSyncStage2>
